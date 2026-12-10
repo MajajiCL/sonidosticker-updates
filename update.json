@@ -1,0 +1,8 @@
+﻿{
+    "versionCode":  3,
+    "versionName":  "1.2.0",
+    "apkUrlArm64":  "https://github.com/MajajiCL/sonidosticker-updates/releases/latest/download/SonidoSticker-arm64-v8a.apk",
+    "apkUrlArm32":  "https://github.com/MajajiCL/sonidosticker-updates/releases/latest/download/SonidoSticker-armeabi-v7a.apk",
+    "changelog":  "Sincronización automática Visual + Audio con preview en vivo, exportación 100% oficial a WhatsApp con 0% riesgo de baneo y auto-actualizador OTA in-app.",
+    "ytDlpFallbackClient":  "tv,web_embedded"
+}
